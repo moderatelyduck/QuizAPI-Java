@@ -10,8 +10,8 @@ import com.cooksys.quiz_api.entities.Question;
 @Mapper(componentModel = "spring", uses = { AnswerMapper.class })
 public interface QuestionMapper {
 
-  QuestionResponseDto entityToDto(Question entity);
+    QuestionResponseDto entityToDto(Question entity);
 
-  List<QuestionResponseDto> entitiesToDtos(List<Question> entities);
+    List<QuestionResponseDto> entitiesToDtos(List<Question> entities);
 
 }

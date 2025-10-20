@@ -12,15 +12,18 @@ import com.cooksys.quiz_api.repositories.QuizRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
-import lombok.RequiredArgsConstructor;
-
 @Component
-@RequiredArgsConstructor
 public class Seeder implements CommandLineRunner {
 
   private final QuizRepository quizRepository;
   private final QuestionRepository questionRepository;
   private final AnswerRepository answerRepository;
+  
+  public Seeder(QuizRepository quizRepository, QuestionRepository questionRepository, AnswerRepository answerRepository) {
+	    this.quizRepository = quizRepository;
+	    this.questionRepository = questionRepository;
+	    this.answerRepository = answerRepository;
+	}
 
   /**
    * This method seeds the database with 2 quizzes. Each quiz has 4 questions and
